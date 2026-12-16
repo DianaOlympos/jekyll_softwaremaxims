@@ -1,5 +1,5 @@
 ---
-title: A Model of How FOSS Works
+title: The Flowers Volunteers Model Of FOSS
 ---
 
 I think we need one more model to explain how FOSS works. It is something I have
