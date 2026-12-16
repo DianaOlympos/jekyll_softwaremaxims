@@ -6,9 +6,9 @@ I think we need one more model to explain how FOSS works. It is something I have
 been thinking about for quite some time. I still believe that most of our
 inability to make any meaningful dent into the FOSS sustainability problem is
 linked to the fact that our mental models to think about FOSS are heavily
-separated from reality. This is pretty visible when you compare the way people
-talk about solutions for FOSS maintainers with the reality that the vast
-majority of maintainers are Hobbyists. A few months ago, Andrew Nesbitt
+separated from reality.<!--more--> This is pretty visible when you compare the
+way people talk about solutions for FOSS maintainers with the reality that the
+vast majority of maintainers are Hobbyists. A few months ago, Andrew Nesbitt
 [posted  all the ways in which FOSS made no sense for an economist.](https://nesbitt.io/2026/06/18/open-source-vs-the-invisible-hand.html)
 I recommend going to read it, I will not repeat his points. On top of this, it
 is getting pretty obvious in my interactions with policymakers and the lobbyists
