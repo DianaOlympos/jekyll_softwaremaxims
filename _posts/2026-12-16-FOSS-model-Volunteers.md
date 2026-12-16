@@ -70,10 +70,9 @@ why am I doing this?
 
 ## What Drives Volunteers?
 
-To me, it is multiple things, let's talk about them in no particular order.
-
-I like to help others have fun, and create a great space for people to play.
-Games are something that have helped me tremendously in my life, and I want more
+To me, it is multiple things, let's talk about them in no particular order. I
+like to help others have fun, and create a great space for people to play. Games
+are something that have helped me tremendously in my life, and I want more
 people to have the ability to discover them and play them. I simply want people
 to have a space for it. This is why I Judge, why I make sure there is a room and
 org for people to come play.
